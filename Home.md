@@ -176,4 +176,4 @@ As a website owner, I want to build high-quality backlinks to my site, so that s
 As a website owner targeting a specific country or region, I want to ensure that my website performs well for users in the local market, who may have slower internet connections or older devices. (Importance: High, Urgency: High) - 13 points- Har
 As a website owner, I want to ensure that the collection and processing of user data on the website comply with GDPR regulations. (Importance: High, Urgency: Medium) - 8 points - Har
 As a website owner, I want to obtain user consent for the use of cookies on the website in compliance with GDPR regulations. (Importance: Medium, Urgency: High) - 5 points - Har
-As a website owner, I want to ensure that users have the necessary information and control over their personal data in compliance with GDPR regulations. (Importance: Medium, Urgency: Medium) - 3 points -Har
+12.As a website owner, I want to ensure that users have the necessary information and control over their personal data in compliance with GDPR regulations. (Importance: Medium, Urgency: Medium) - 3 points -Har
